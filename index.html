@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maymy | My Little World</title>
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+html{scroll-behavior:smooth}
+body{
+ background:#fff8fb;
+ color:#70475b;
+ font-family:'Trebuchet MS',sans-serif;
+ overflow-x:hidden;
+}
+header{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:22px 9%;
+ background:#fff8fb;
+ position:sticky;
+ top:0;
+ z-index:10;
+ box-shadow:0 3px 15px #e9b9d022;
+}
+.logo{
+ font-size:27px;
+ font-weight:bold;
+ color:#d76b9d;
+}
+nav a{
+ text-decoration:none;
+ color:#98647d;
+ margin-left:20px;
+ font-size:14px;
+}
+nav a:hover{color:#df78a8}
+section{padding:90px 10%}
+.hero{
+ min-height:90vh;
+ display:flex;
+ align-items:center;
+ background:
+ radial-gradient(circle at 85% 20%,#f9d8e8,transparent 30%),
+ #fff2f7;
+}
+.hello{
+ letter-spacing:3px;
+ font-size:12px;
+ color:#d178a0;
+}
+h1{
+ font-size:clamp(55px,9vw,90px);
+ color:#bd5c89;
+ line-height:1.1;
+ margin:20px 0;
+}
+.hero p{
+ max-width:500px;
+ line-height:1.9;
+ color:#956a7e;
+}
+.btn{
+ display:inline-block;
+ margin-top:25px;
+ padding:13px 27px;
+ border-radius:30px;
+ background:#df86ad;
+ color:white;
+ text-decoration:none;
+ box-shadow:0 5px 15px #e5a9c6;
+ transition:.3s;
+}
+.btn:hover{transform:translateY(-4px)}
+.heading{
+ text-align:center;
+ color:#c46691;
+ font-size:36px;
+ margin-bottom:35px;
+}
+.about{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:30px;
+ align-items:center;
+}
+.card{
+ background:#fff;
+ border:1px solid #f5d9e6;
+ border-radius:23px;
+ padding:30px;
+ box-shadow:0 8px 30px #e9b9d022;
+}
+.profile{
+ min-height:280px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ background:linear-gradient(135deg,#f9d8e7,#f3e5f9);
+ color:#bd6591;
+ font-size:85px;
+}
+p{
+ line-height:1.9;
+ color:#956d80;
+}
+.skills,.gallery{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:20px;
+}
+.skill{
+ background:#fff;
+ border-radius:20px;
+ padding:25px;
+ border:1px solid #f4d9e6;
+}
+.skill h3{color:#c56892;margin:10px 0}
+.art{
+ min-height:180px;
+ border-radius:20px;
+ padding:25px;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ transition:.3s;
+}
+.art:hover{transform:scale(1.03)}
+.art h3{color:#a84f7a}
+.art1{background:#f9dce9}
+.art2{background:#eee1f8}
+.art3{background:#fcebdc}
+.art4{background:#dceef5}
+.contact{
+ text-align:center;
+ background:#fceaf2;
+}
+footer{
+ text-align:center;
+ padding:25px;
+ color:#b17b95;
+ background:#fff8fb;
+}
+@media(max-width:650px){
+ header{padding:18px 5%}
+ nav a{margin-left:8px;font-size:11px}
+ section{padding:75px 7%}
+ .about,.skills,.gallery{
+  grid-template-columns:1fr;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">maymy ♡</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Interests</a>
+  <a href="#gallery">Gallery</a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <div>
+  <div class="hello">✿ WELCOME TO MY LITTLE WORLD ✿</div>
+  <h1>Hello,<br>I'm Maymy ♡</h1>
+  <p>
+   A little dreamer with a creative heart.
+   Welcome to my personal space, where
+   imagination meets inspiration.
+  </p>
+  <a href="#about" class="btn">Discover My World ♡</a>
+ </div>
+</section>
+
+<section id="about">
+ <h2 class="heading">About Me 🌷</h2>
+ <div class="about">
+  <div class="card profile">୨୧</div>
+  <div class="card">
+   <h2 style="color:#c46691;margin-bottom:15px">
+    Nice to meet you!
+   </h2>
+   <p>
+    Halo! Aku Maymy.
+    Selamat datang di website pribadiku!
+    Ini adalah ruang kecil untuk mengenal
+    diriku, melihat minat, kreativitas,
+    dan berbagai hal yang aku sukai.
+    Aku percaya bahwa setiap orang
+    punya cerita dan keunikan tersendiri.
+   </p>
+  </div>
+ </div>
+</section>
+
+<section id="skills">
+ <h2 class="heading">My Interests ♡</h2>
+ <div class="skills">
+  <div class="skill">
+   <h3>🎀 Creativity</h3>
+   <p>Exploring beautiful ideas and inspiration.</p>
+  </div>
+  <div class="skill">
+   <h3>🌸 Art & Design</h3>
+   <p>Expressing imagination through art.</p>
+  </div>
+  <div class="skill">
+   <h3>🦋 Learning</h3>
+   <p>Discovering new things every day.</p>
+  </div>
+  <div class="skill">
+   <h3>♡ Lifestyle</h3>
+   <p>Collecting little moments and memories.</p>
+  </div>
+ </div>
+</section>
+
+<section id="gallery">
+ <h2 class="heading">My Little Gallery 🌷</h2>
+ <div class="gallery">
+  <div class="art art1">
+   <h3>♡ 01</h3>
+   <p>My Creative Collection</p>
+  </div>
+  <div class="art art2">
+   <h3>♡ 02</h3>
+   <p>My Favorite Things</p>
+  </div>
+  <div class="art art3">
+   <h3>♡ 03</h3>
+   <p>Beautiful Memories</p>
+  </div>
+  <div class="art art4">
+   <h3>♡ 04</h3>
+   <p>My Little Projects</p>
+  </div>
+ </div>
+</section>
+
+<section class="contact">
+ <h2 class="heading">Thank You for Visiting! ♡</h2>
+ <p>
+  Keep dreaming, keep creating,
+  and always be yourself.
+ </p>
+ <a href="#home" class="btn">Back to Top ↑</a>
+</section>
+
+<footer>
+ ©️ 2026 Maymy · Made with love ♡
+</footer>
+
+</body>
+</html>
